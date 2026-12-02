@@ -17,7 +17,7 @@
 #l1.pop(34)
 #print(l1.pop(3))
 #print(l1)
-print("hello every body")
+
 
 
 
